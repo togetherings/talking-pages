@@ -1,0 +1,59 @@
+# Checks the game, builds its zips and plays it in a real Kolibri, on every pull request and every
+# change to main. Made by "edugame new --github". The steps are EduGame Kit's (its game.yml workflow),
+# at the kit release named after "@": Dependabot (.github/dependabot.yml) opens a pull request
+# here when a new kit release comes out, and these checks run on it.
+#
+#   * Every run: the zips are in the run's "Artifacts" (Actions tab > the run > game-zips),
+#     so you can try them without installing anything. Screenshots of the game in Kolibri are
+#     in "kolibri-screenshots".
+#   * A pull request that changes only documents (README, CHANGELOG, docs/ ...) skips the slow
+#     checks: nothing learners get has changed.
+#   * Publish a release (Releases > Draft a new release, with a tag like v0.1.0 that matches
+#     "version" in edugame.json): the zips are attached to it.
+name: Build
+
+on:
+  push:
+    branches: [main]     # pull requests run the checks themselves: pushing to their branch doesn't run them twice
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+# A newer push to the same pull request stops the checks still running for the older one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: write      # only used to attach the zips to a release
+
+jobs:
+  kit:
+    name: Kit
+    uses: togetherings/edugame-kit/.github/workflows/game.yml@v0.4.0
+    with:
+      browser-tests: python -m tests.e2e_browser --screenshots screenshots   # the game's browser test (Playwright)
+      games-page: true                     # also play it on the Kolibri Games games page
+    #   tests: node tests/run-tests.js     # the game's own tests, if it has any
+    #   each-language: true                # also one zip per language (for games in several languages)
+    #   release-bundles: true              # games with packages: a release gets a zip of zips per language
+    #   kolibri: false                     # to skip playing it in a real Kolibri
+    #   kolibri-packages: 1                # for a game with packages: play only the first in Kolibri (default all)
+    #   kolibri-jobs: 3                    # ... split between 3 jobs that run at the same time
+    #   skip-for: "*.md docs/*"            # files that never reach learners (changing only these skips the slow checks)
+
+  # The name the "Protect main" ruleset asks for (see docs/platforms/GITHUB_PAGES.md in the
+  # kit): it passes only when every job above passed. Add new jobs to "needs". (Jobs the kit
+  # skips on purpose, like the slow ones for a pull request that changes only documents, count
+  # as passed: "kit" passes.)
+  checks-passed:
+    name: Checks passed
+    if: always()
+    needs: [kit]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every check passed
+        run: |
+          echo '${{ toJSON(needs) }}'
+          test "${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped') }}" = "false"

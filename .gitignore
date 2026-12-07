@@ -1,0 +1,11 @@
+# Built and test files: made again by the commands in README.md
+dist/
+bundles/
+_site/
+site/
+screenshots/
+kolibri-screenshots/
+games-page-screenshots/
+__pycache__/
+*.pyc
+.DS_Store

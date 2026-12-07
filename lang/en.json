@@ -1,0 +1,22 @@
+{
+  "_language": {
+    "name": "English",
+    "dir": "ltr"
+  },
+  "_style": "Words players see: sentence case for everything, titles and buttons too (\"Play again\", not \"Play Again\"), plain words, active voice, and the Oxford comma in English lists of three or more. Names keep their capitals: list them in _names, and edugame check won't mention them.",
+  "_names": [
+    "Journal"
+  ],
+  "title": "My game",
+  "description": "Solve sums to open the next level. Your level is saved.",
+  "level": "Level {n} of {total}",
+  "question": "What is {a} + {b}?",
+  "right": "Right! Level {n} is open.",
+  "wrong": "Not quite. Try again.",
+  "all_done": "You finished every level.",
+  "start_over": "Start over",
+  "saved_where": "Saved: {where}",
+  "where_account": "your account",
+  "where_journal": "the Journal",
+  "where_browser": "this browser"
+}
