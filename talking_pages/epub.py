@@ -57,6 +57,27 @@ class Item:
         return "Item(%s, %s)" % (self.id, self.href)
 
 
+def _unwrap(el):
+    """Put an element's text and children in its place."""
+    parent, prev = el.getparent(), el.getprevious()
+    at = parent.index(el)
+    text = el.text or ""
+    if prev is not None:
+        prev.tail = (prev.tail or "") + text
+    else:
+        parent.text = (parent.text or "") + text
+    children = list(el)
+    for k, child in enumerate(children):
+        parent.insert(at + k, child)
+    last = children[-1] if children else (parent[at - 1] if at > 0 else None)
+    tail = el.tail or ""
+    parent.remove(el)
+    if last is not None:
+        last.tail = (last.tail or "") + tail
+    else:
+        parent.text = (parent.text or "") + tail
+
+
 class Epub:
     def __init__(self, files):
         self.files = dict(files)
@@ -173,6 +194,49 @@ class Epub:
             el.set("refines", refines)
         el.text = value
         return el
+
+    def remove_readalong(self):
+        """Take out what an earlier Talking Pages build added (its tp- items, overlays, metadata, stylesheet link
+        and word spans), so the book can be built again from new recordings. Returns True if there was any."""
+        man = self.manifest
+        ours = {i.id: i for i in man.values() if i.id.startswith("tp-") and i.id != "tp-nav"}
+        if not ours:
+            return False
+        manifest_el = self.opf.find("opf:manifest", NS)
+        for el in list(manifest_el.findall("opf:item", NS)):
+            if el.get("id") in ours:
+                manifest_el.remove(el)
+            elif el.get("media-overlay") in ours:
+                del el.attrib["media-overlay"]
+        spine_el = self.opf.find("opf:spine", NS)
+        for ref in list(spine_el.findall("opf:itemref", NS)):
+            if ref.get("idref") in ours:
+                spine_el.remove(ref)
+        md = self.opf.find("opf:metadata", NS)
+        for el in list(md.findall("opf:meta", NS)):
+            prop = el.get("property", "")
+            if prop in ("media:duration", "media:active-class", "media:playback-active-class", "media:narrator") or \
+                    (el.get("refines") or "").lstrip("#") in ours:
+                md.remove(el)
+        for item in ours.values():
+            self.files.pop(item.href, None)
+        css = {posixpath.basename(i.href) for i in ours.values() if i.media_type == "text/css"}
+        for item in self.manifest.values():
+            if item.media_type != XHTML or item.href not in self.files:
+                continue
+            root = parse_xml(self.files[item.href])
+            changed = False
+            for link in list(root.iter("{%s}link" % NS["xhtml"])):
+                if posixpath.basename(link.get("href", "")) in css:
+                    link.getparent().remove(link)
+                    changed = True
+            for span in list(root.iter("{%s}span" % NS["xhtml"])):
+                if re.match(r"^tp-w\d+$", span.get("id", "")) and len(span.attrib) == 1:
+                    _unwrap(span)
+                    changed = True
+            if changed:
+                self.files[item.href] = serialize(root)
+        return True
 
     # ------------------------------------------------------------------ table of contents
     def toc(self):

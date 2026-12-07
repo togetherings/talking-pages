@@ -51,6 +51,9 @@ with **Hear sentence**, **Read from here**, and **Save** (for **My words**).
 It saves `{b, c, t, r, w}`: the book's identifier, the chapter, the place in it in seconds, the speed, and the
 saved words.
 
+For a server that serves its own books (like Calibre-Web), `python tools/reader_only.py OUT` writes the reader
+without any book.
+
 ### A zip for each book
 
 Each book is a package in `edugame.json`, so it gets its own zip for Kolibri Studio:
@@ -64,7 +67,7 @@ Each book is a package in `edugame.json`, so it gets its own zip for Kolibri Stu
 ```bash
 pip install git+https://github.com/togetherings/edugame-kit.git
 edugame check .
-edugame build .                   # dist/talking-pages-west-african-folk-tales-0.1.0.zip
+edugame build .                   # dist/talking-pages-west-african-folk-tales-0.2.0.zip
 edugame preview .                 # try it in a browser
 python -m tests.e2e_browser       # the browser test (needs Playwright)
 ```
@@ -96,6 +99,9 @@ talking-pages formats             # the e-book formats this computer can read
 - **Out:** an EPUB 3 book with a Media Overlay for every narrated document, the audio cut per chapter as Ogg Opus
   (or MP3 with `--audio-format mp3`, for old Apple devices), `tp-pronunciations.pls` with the pronunciations it used,
   and, with `--glossary`, a glossary of the book's harder words. `--folder` also writes it unzipped, for the reader.
+
+A read-along book can go in again as the book: the builder takes out what an earlier build added first, so the
+new recordings replace the old ones.
 
 Options: `--lexicon names.pls` (how to say the book's names: W3C PLS, in IPA or ARPABET), `--glossary wordnet.xml`
 (a WN-LMF file, which may be gzipped), `--narrator`, `--bitrate`, `--skip-class` (a class of text the narrator
