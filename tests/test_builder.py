@@ -126,3 +126,26 @@ def test_build_the_fixture_book(tmp_path):
     assert result["pars"] > 450                     # the first tale is about 510 words
     assert report.aligned >= 0.95 * result["pars"]
     assert (tmp_path / "book" / "META-INF" / "container.xml").exists()
+
+
+def test_an_earlier_read_along_is_taken_out():
+    book = epub.Epub.open(BOOK)
+    book.upgrade_to_3()
+    doc = next(i for i, _ in book.spine if b"Anansi" in book.read(i.href))
+    before = book.read(doc.href)
+    root = etree.fromstring(before)
+    words.WordWrapper(root).wrap()
+    book.set_file(doc.href, epub.serialize(root))
+    book.add_item(book.href("tp-readalong.css"), "x", "text/css", id="tp-readalong-css")
+    book.add_item(book.href("doc.smil"), "<smil/>", "application/smil+xml", id="tp-mo-x")
+    book.item_element(doc.id).set("media-overlay", "tp-mo-x")
+    book.set_meta("media:duration", "0:00:01", refines="#tp-mo-x")
+    book.set_meta("media:narrator", "Someone")
+    assert book.remove_readalong()
+    assert not [i for i in book.manifest.values() if i.id.startswith("tp-") and i.id != "tp-nav"]
+    assert book.item_element(doc.id).get("media-overlay") is None
+    after = book.read(doc.href)
+    assert b"tp-w" not in after
+    text = lambda data: "".join(etree.fromstring(data).itertext())
+    assert text(after) == text(before)
+    assert not book.remove_readalong()

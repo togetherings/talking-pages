@@ -230,7 +230,11 @@
         Object.keys(blobs).forEach(function (k2) { URL.revokeObjectURL(blobs[k2]); });
         blobs = {};
         blobs[src] = URL.createObjectURL(b);
-        return play(blobs[src]);
+        return play(blobs[src]).then(function () {
+          // A page whose security policy doesn't allow audio from memory plays the file from its address.
+          if (audio.error && token === loadToken) { delete blobs[src]; return play(src); }
+          return null;
+        });
       })["catch"](function () { return play(src); });
   }
 

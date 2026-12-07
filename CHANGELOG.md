@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0
+
+- The builder can make a read-along book again from a read-along book: it takes out what the earlier build added
+  (its audio, overlays, glossary, pronunciations, and word spans) first. Calibre-Web needs this, because it keeps the
+  read-along book in place of the original.
+- The reader plays a chapter's audio from its address when the page's security policy doesn't allow audio from
+  memory.
+- `tools/reader_only.py` writes the reader without any book, for servers like Calibre-Web that serve their own books.
+
 ## 0.1.0
 
 - The first version of Talking Pages.

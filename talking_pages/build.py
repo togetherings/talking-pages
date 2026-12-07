@@ -51,6 +51,8 @@ def build(book_path, audio_paths, out_epub=None, out_folder=None, audio_format="
     log = log or Report()
     with tempfile.TemporaryDirectory(prefix="talking-pages-") as tmp:
         book = convert.to_epub(book_path, tmp, log)
+        if book.remove_readalong():
+            log("  took out the read-along of an earlier build: it is made again from these recordings")
         upgraded = book.upgrade_to_3()
         if upgraded:
             log("  made it an EPUB 3 book (it was EPUB %s)" % "2")
