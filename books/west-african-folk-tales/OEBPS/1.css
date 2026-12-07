@@ -1,0 +1,877 @@
+html {
+    line-height: 1.3
+    }
+@media screen {
+    body {
+        margin: 0
+        }
+    }
+.pagedjs_page_content > div {
+    margin: 0
+    }
+main {
+    display: block
+    }
+h1 {
+    font-size: 2em;
+    margin: 0.67em 0
+    }
+hr {
+    height: 0;
+    overflow: visible
+    }
+pre {
+    font-family: monospace, monospace;
+    font-size: 1em
+    }
+a {
+    background-color: transparent
+    }
+abbr[title] {
+    border-bottom: none;
+    text-decoration: underline;
+    text-decoration: underline dotted
+    }
+b, strong {
+    font-weight: bolder
+    }
+code, kbd, samp {
+    font-family: monospace, monospace;
+    font-size: 1em
+    }
+small {
+    font-size: 80%
+    }
+sub, sup {
+    font-size: 67%;
+    line-height: 0;
+    vertical-align: baseline
+    }
+sub {
+    bottom: -0.25em
+    }
+sup {
+    top: -0.5em
+    }
+img {
+    border-style: none
+    }
+body {
+    font-family: serif;
+    font-size: 100%;
+    text-align: left
+    }
+@media screen {
+    body {
+        margin-top: 2.4em
+        }
+    }
+.pagedjs_page_content > div {
+    margin-top: 2.4em
+    }
+div.front {
+    margin-bottom: 7.2em
+    }
+div.body {
+    margin-bottom: 7.2em
+    }
+div.back {
+    margin-bottom: 2.4em
+    }
+.div0 {
+    margin-top: 7.2em;
+    margin-bottom: 7.2em
+    }
+.div1 {
+    margin-top: 5.6em;
+    margin-bottom: 5.6em
+    }
+.div2 {
+    margin-top: 4.8em;
+    margin-bottom: 4.8em
+    }
+.div3 {
+    margin-top: 3.6em;
+    margin-bottom: 3.6em
+    }
+.div4 {
+    margin-top: 2.4em;
+    margin-bottom: 2.4em
+    }
+.div5, .div6, .div7 {
+    margin-top: 1.44em;
+    margin-bottom: 1.44em
+    }
+.div0:last-child, .div1:last-child, .div2:last-child, .div3:last-child, .div4:last-child, .div5:last-child, .div6:last-child, .div7:last-child {
+    margin-bottom: 0
+    }
+blockquote div.front {
+    margin-top: 0;
+    margin-bottom: 0
+    }
+blockquote div.body {
+    margin-top: 0;
+    margin-bottom: 0
+    }
+blockquote div.back {
+    margin-top: 0;
+    margin-bottom: 0
+    }
+.divBody .div1:first-child, .divBody .div2:first-child, .divBody .div3:first-child, .divBody .div4:first-child, .divBody .div5:first-child, .divBody .div6:first-child, .divBody .div7:first-child {
+    margin-top: 0
+    }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    clear: both;
+    font-style: normal;
+    text-transform: none
+    }
+h3, .h3 {
+    font-size: 1.2em
+    }
+h3.label {
+    font-size: 1em;
+    margin-bottom: 0
+    }
+h4, .h4 {
+    font-size: 1em
+    }
+.alignleft {
+    text-align: left
+    }
+.alignright {
+    text-align: right
+    }
+.alignblock {
+    text-align: justify
+    }
+p.tb, hr.tb, .par.tb {
+    margin: 1.6em auto;
+    text-align: center
+    }
+p.argument, p.note, p.tocArgument, .par.argument, .par.note, .par.tocArgument {
+    font-size: 0.9em;
+    text-indent: 0
+    }
+p.argument, p.tocArgument, .par.argument, .par.tocArgument {
+    margin: 1.58em 10%
+    }
+td.tocDivNum {
+    vertical-align: top
+    }
+td.tocPageNum {
+    vertical-align: bottom
+    }
+.opener, .address {
+    margin-top: 1.6em;
+    margin-bottom: 1.6em
+    }
+.addrline {
+    margin-top: 0;
+    margin-bottom: 0
+    }
+.dateline {
+    margin-top: 1.6em;
+    margin-bottom: 1.6em;
+    text-align: right
+    }
+.salute {
+    margin-top: 1.6em;
+    margin-left: 3.58em;
+    text-indent: -2em
+    }
+.signed {
+    margin-top: 1.6em;
+    margin-left: 3.58em;
+    text-indent: -2em
+    }
+.epigraph {
+    font-size: 0.9em;
+    width: 60%;
+    margin-left: auto
+    }
+.epigraph span.bibl {
+    display: block;
+    text-align: right
+    }
+.trailer {
+    clear: both;
+    margin-top: 3.6em
+    }
+span.abbr, abbr {
+    white-space: nowrap
+    }
+span.parnum {
+    font-weight: bold
+    }
+span.corr, span.gap {
+    border-bottom: 1px dotted red
+    }
+span.num, span.trans, span.trans {
+    border-bottom: 1px dotted gray
+    }
+span.measure {
+    border-bottom: 1px dotted green
+    }
+.ex {
+    letter-spacing: 0.2em
+    }
+.sc {
+    font-variant: small-caps
+    }
+.asc {
+    font-variant: small-caps;
+    text-transform: lowercase
+    }
+.uc {
+    text-transform: uppercase
+    }
+.tt {
+    font-family: monospace
+    }
+.underline {
+    text-decoration: underline
+    }
+.overline, .overtilde {
+    text-decoration: overline
+    }
+.rm {
+    font-style: normal
+    }
+.red {
+    color: red
+    }
+hr {
+    clear: both;
+    border: none;
+    border-bottom: 1px solid black;
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1em;
+    text-align: center
+    }
+hr.dotted {
+    border-bottom: 2px dotted black
+    }
+hr.dashed {
+    border-bottom: 2px dashed black
+    }
+.aligncenter {
+    text-align: center
+    }
+h1, h2, .h1, .h2 {
+    font-size: 1.44em;
+    line-height: 1.5
+    }
+h1.label, h2.label {
+    font-size: 1.2em;
+    margin-bottom: 0
+    }
+h5, h6 {
+    font-size: 1em;
+    font-style: italic
+    }
+p, .par {
+    text-indent: 0
+    }
+p.firstlinecaps:first-line, .par.firstlinecaps:first-line {
+    text-transform: uppercase
+    }
+.hangq {
+    text-indent: -0.32em
+    }
+.hangqq {
+    text-indent: -0.42em
+    }
+.hangqqq {
+    text-indent: -0.84em
+    }
+p.dropcap:first-letter, .par.dropcap:first-letter {
+    float: left;
+    clear: left;
+    margin: 0 0.05em 0 0;
+    padding: 0;
+    line-height: 0.8;
+    font-size: 420%;
+    vertical-align: super
+    }
+blockquote, p.quote, div.blockquote, div.argument, .par.quote {
+    font-size: 0.9em;
+    margin: 1.58em 5%
+    }
+.pageNum a, a.noteRef:hover, a.pseudoNoteRef:hover, a.hidden:hover, a.hidden {
+    text-decoration: none
+    }
+.advertisement, .advertisements {
+    background-color: #FFFEE0;
+    border: black 1px dotted;
+    color: #000;
+    margin: 2em 5%;
+    padding: 1em
+    }
+.footnotes .body {
+    padding: 0
+    }
+.footnotes .div1 {
+    padding: 0
+    }
+.fnarrow {
+    color: #AAA;
+    font-weight: bold;
+    text-decoration: none
+    }
+.fnarrow:hover, .fnreturn:hover {
+    color: #600
+    }
+.fnreturn {
+    color: #AAA;
+    font-size: 80%;
+    font-weight: bold;
+    text-decoration: none;
+    vertical-align: 0.25em
+    }
+a {
+    text-decoration: none
+    }
+a:hover {
+    text-decoration: underline;
+    background-color: #e9f5ff
+    }
+a.noteRef, a.pseudoNoteRef {
+    font-size: 67%;
+    line-height: 0;
+    vertical-align: baseline;
+    text-decoration: none;
+    margin-left: 0.1em
+    }
+.displayfootnote {
+    display: none
+    }
+div.footnotes {
+    font-size: 80%;
+    margin-top: 1em;
+    padding: 0
+    }
+hr.fnsep {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+    width: 25%
+    }
+p.footnote, .par.footnote {
+    margin-bottom: 0.5em;
+    margin-top: 0.5em
+    }
+p.footnote .fnlabel, .par.footnote .fnlabel {
+    float: left;
+    margin-left: -0.1em;
+    margin-top: 0.9em;
+    min-width: 1em;
+    padding-right: 0.4em
+    }
+.apparatusnote {
+    text-decoration: none
+    }
+.apparatusnote:target, .fndiv:target {
+    background-color: #eaf3ff
+    }
+table.tocList {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 0;
+    border-collapse: collapse
+    }
+td.tocPageNum, td.tocDivNum {
+    text-align: right;
+    min-width: 10%;
+    border-width: 0;
+    white-space: nowrap
+    }
+td.tocDivNum {
+    padding-left: 0;
+    padding-right: 0.5em
+    }
+td.tocPageNum {
+    padding-left: 0.5em;
+    padding-right: 0
+    }
+td.tocDivTitle {
+    width: auto
+    }
+p.tocPart, .par.tocPart {
+    margin: 1.58em 0;
+    font-variant: small-caps
+    }
+p.tocChapter, .par.tocChapter {
+    margin: 1.58em 0
+    }
+p.tocSection, .par.tocSection {
+    margin: 0.7em 5%
+    }
+table.tocList td {
+    vertical-align: top
+    }
+table.tocList td.tocPageNum {
+    vertical-align: bottom
+    }
+table.inner {
+    display: inline-table;
+    border-collapse: collapse;
+    width: 100%
+    }
+td.itemNum {
+    text-align: right;
+    min-width: 5%;
+    padding-right: 0.8em
+    }
+td.innerContainer {
+    padding: 0;
+    margin: 0
+    }
+.index {
+    font-size: 80%
+    }
+.index p {
+    text-indent: -1em;
+    margin-left: 1em
+    }
+.indexToc {
+    text-align: center
+    }
+.transcriberNote {
+    background-color: #DDE;
+    border: black 1px dotted;
+    color: #000;
+    font-family: sans-serif;
+    font-size: 80%;
+    margin: 2em 5%;
+    padding: 1em
+    }
+.missingTarget {
+    text-decoration: line-through;
+    color: red
+    }
+.correctionTable {
+    width: 75%
+    }
+.width20 {
+    width: 20%
+    }
+.width40 {
+    width: 40%
+    }
+p.smallprint, li.smallprint, .par.smallprint {
+    color: #666;
+    font-size: 80%
+    }
+span.musictime {
+    vertical-align: middle;
+    display: inline-block;
+    text-align: center
+    }
+span.musictime, span.musictime span.top, span.musictime span.bottom {
+    padding: 1px 0.5px;
+    font-size: xx-small;
+    font-weight: bold;
+    line-height: 0.7em
+    }
+span.musictime span.bottom {
+    display: block
+    }
+ul {
+    list-style-type: none
+    }
+.splitListTable {
+    margin-left: 0
+    }
+.numberedItem {
+    text-indent: -3em;
+    margin-left: 3em
+    }
+.numberedItem .itemNumber {
+    float: left;
+    width: 3em;
+    display: inline-block;
+    text-align: right
+    }
+.itemGroupTable {
+    border-collapse: collapse;
+    margin-left: 0
+    }
+.itemGroupTable td {
+    padding: 0;
+    margin: 0;
+    vertical-align: middle
+    }
+.itemGroupBrace {
+    padding: 0 0.5em !important
+    }
+.titlePage {
+    border: #DDD 2px solid;
+    margin: 3em 0 7em 0;
+    padding: 5em 10% 6em 10%;
+    text-align: center
+    }
+.titlePage .docTitle {
+    line-height: 1.7;
+    margin: 2em 0 2em 0;
+    font-weight: bold
+    }
+.titlePage .docTitle .mainTitle {
+    font-size: 1.8em
+    }
+.titlePage .docTitle .subTitle, .titlePage .docTitle .seriesTitle, .titlePage .docTitle .volumeTitle {
+    font-size: 1.44em
+    }
+.titlePage .byline {
+    margin: 2em 0 2em 0;
+    font-size: 1.2em;
+    line-height: 1.5
+    }
+.titlePage .byline .docAuthor {
+    font-size: 1.2em;
+    font-weight: bold
+    }
+.titlePage .figure {
+    margin: 2em auto
+    }
+.titlePage .docImprint {
+    margin: 4em 0 0 0;
+    font-size: 1.2em;
+    line-height: 1.5
+    }
+.titlePage .docImprint .docDate {
+    font-size: 1.2em;
+    font-weight: bold
+    }
+div.figure {
+    text-align: center
+    }
+.figure {
+    margin-left: auto;
+    margin-right: auto
+    }
+.floatLeft {
+    float: left;
+    margin: 10px 10px 10px 0
+    }
+.floatRight {
+    float: right;
+    margin: 10px 0 10px 10px
+    }
+p.figureHead, .par.figureHead {
+    font-size: 100%;
+    text-align: center
+    }
+.figAnnotation {
+    font-size: 80%;
+    margin: 0 auto
+    }
+.figTopLeft, .figBottomLeft {
+    float: left
+    }
+.figTopRight, .figBottomRight {
+    float: right
+    }
+.figure p, .figure .par {
+    font-size: 80%;
+    margin-top: 0;
+    text-align: center
+    }
+img {
+    border-width: 0
+    }
+td.galleryFigure {
+    text-align: center;
+    vertical-align: middle
+    }
+td.galleryCaption {
+    text-align: center;
+    vertical-align: top
+    }
+.lgouter {
+    margin-left: auto;
+    margin-right: auto;
+    display: table
+    }
+.lg {
+    text-align: left;
+    padding: 0.5em 0 0.5em 0
+    }
+.lg h4, .lgouter h4 {
+    font-weight: normal
+    }
+.lg .lineNum, .sp .lineNum, .lgouter .lineNum {
+    color: #777;
+    font-size: 90%;
+    margin: 0;
+    text-align: center;
+    text-indent: 0;
+    width: 1.75em
+    }
+p.line, .par.line {
+    margin: 0 0 0 0
+    }
+span.hemistich {
+    visibility: hidden
+    }
+.verseNum {
+    font-weight: bold
+    }
+.speaker {
+    font-weight: bold;
+    margin-bottom: 0.4em
+    }
+.sp .line {
+    margin: 0 10%;
+    text-align: left
+    }
+.castlist, .castitem {
+    list-style-type: none
+    }
+.castGroupTable {
+    border-collapse: collapse;
+    margin-left: 0
+    }
+.castGroupTable td {
+    padding: 0;
+    margin: 0;
+    vertical-align: middle
+    }
+.castGroupBrace {
+    padding: 0 0.5em !important
+    }
+@media screen {
+    body {
+        padding: 1.58em 16%
+        }
+    }
+.pagedjs_page_content > div {
+    padding: 1.58em 16%
+    }
+.pageNum {
+    display: inline;
+    font-size: 8.4pt;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    letter-spacing: normal
+    }
+.marginnote {
+    font-size: 0.8em;
+    height: 0;
+    text-indent: 0;
+    width: 14%;
+    text-align: left
+    }
+.right-marginnote {
+    font-size: 0.8em;
+    height: 0;
+    text-indent: 0;
+    text-align: right;
+    width: 11%
+    }
+.cut-in-left-note {
+    font-size: 0.8em;
+    left: 1%;
+    float: left;
+    text-indent: 0;
+    width: 14%;
+    text-align: left;
+    padding: 0.8em 0.8em 0.8em 0
+    }
+.cut-in-right-note {
+    font-size: 0.8em;
+    left: 1%;
+    float: right;
+    text-indent: 0;
+    width: 14%;
+    text-align: right;
+    padding: 0.8em 0 0.8em 0.8em
+    }
+span.tocPageNum, span.flushright {
+    text-indent: 0
+    }
+.pglink::after {
+    content: " 📘";
+    font-size: 80%;
+    font-style: normal;
+    font-weight: normal
+    }
+.catlink::after {
+    content: " 📇";
+    font-size: 80%;
+    font-style: normal;
+    font-weight: normal
+    }
+.exlink::after, .wplink::after, .biblink::after, .qurlink::after, .seclink::after {
+    content: " ↗️";
+    color: blue;
+    font-size: 80%;
+    font-style: normal;
+    font-weight: normal
+    }
+.pglink:hover {
+    background-color: #DCFFDC
+    }
+.catlink:hover {
+    background-color: #FFFFDC
+    }
+.exlink:hover, .wplink:hover, .biblink:hover, .qurlink:hover, .seclin:hover {
+    background-color: #FFDCDC
+    }
+body {
+    background: #FFF;
+    font-family: serif
+    }
+body {
+    color: black
+    }
+a.hidden {
+    color: black
+    }
+h1, h2, .h1, .h2 {
+    text-align: center;
+    font-variant: small-caps;
+    font-weight: normal
+    }
+p.byline {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 2em
+    }
+.div2 p.byline, .div3 p.byline, .div4 p.byline, .div5 p.byline, .div6 p.byline, .div7 p.byline {
+    text-align: left
+    }
+.figureHead, .noteRef, .pseudoNoteRef, .marginnote, .right-marginnote, p.legend, .verseNum {
+    color: #600
+    }
+.rightnote, .pageNum, .lineNum, .pageNum a {
+    color: #AAA
+    }
+a.hidden:hover, a.noteRef:hover, a.pseudoNoteRef:hover {
+    color: red
+    }
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal
+    }
+table {
+    margin-left: auto;
+    margin-right: auto
+    }
+.tablecaption {
+    text-align: center
+    }
+.arab {
+    font-family: Scheherazade, serif
+    }
+.aran {
+    font-family: "Awami Nastaliq", serif
+    }
+.grek {
+    font-family: "Charis SIL", serif
+    }
+.hebr {
+    font-family: Shlomo, "Ezra SIL", serif
+    }
+.syrc {
+    font-family: "Serto Jerusalem", serif
+    }
+.cover-imagewidth {
+    width: 494px
+    }
+.xd31e88 {
+    font-size: large;
+    text-align: center
+    }
+.xd31e92 {
+    font-size: x-large
+    }
+.frontispiecewidth {
+    width: 485px
+    }
+.titlepage-imagewidth {
+    width: 487px
+    }
+.xd31e142 {
+    font-size: small;
+    text-align: center
+    }
+.p030width {
+    width: 720px
+    }
+.p034width {
+    width: 484px
+    }
+.p040width {
+    width: 720px
+    }
+.p046width {
+    width: 720px
+    }
+.p052width {
+    width: 720px
+    }
+.p056width {
+    width: 720px
+    }
+.p066width {
+    width: 720px
+    }
+.p070width {
+    width: 720px
+    }
+.p078width {
+    width: 484px
+    }
+.p082width {
+    width: 720px
+    }
+.p092width {
+    width: 720px
+    }
+.p100width {
+    width: 485px
+    }
+.p106width {
+    width: 720px
+    }
+.p120width {
+    width: 487px
+    }
+.p126width {
+    width: 720px
+    }
+.p130width {
+    width: 720px
+    }
+.p136width {
+    width: 720px
+    }
+.p142width {
+    width: 720px
+    }
+.p152width {
+    width: 720px
+    }
+.p164width {
+    width: 720px
+    }
+.p172width {
+    width: 720px
+    }
+.p178width {
+    width: 720px
+    }
+.p182width {
+    width: 720px
+    }
+body {
+    background: initial;
+    color: initial
+    }
+a[href] {
+    text-decoration: underline
+    }

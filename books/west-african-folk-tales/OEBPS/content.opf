@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<package xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="en">
+  <metadata>
+    <dc:rights>Public domain in the USA.</dc:rights>
+    <dc:identifier id="id">http://www.gutenberg.org/66923</dc:identifier>
+    <dc:contributor id="author_0">W. H. Barker</dc:contributor>
+    <meta property="file-as" refines="#author_0">Barker, W. H. (William Henry)</meta>
+    <meta property="role" refines="#author_0" scheme="marc:relators">com</meta>
+    <dc:contributor id="author_1">Cecilia Sinclair</dc:contributor>
+    <meta property="file-as" refines="#author_1">Sinclair, Cecilia</meta>
+    <meta property="role" refines="#author_1" scheme="marc:relators">com</meta>
+    <dc:title>West African Folk-Tales</dc:title>
+    <dc:language>en</dc:language>
+    <dc:subject>Folklore -- Africa, West</dc:subject>
+    <dc:subject>Tales -- Africa, West</dc:subject>
+    <dc:date>2021-12-11</dc:date>
+    <dc:source>https://www.gutenberg.org/files/66923/66923-h/66923-h.htm</dc:source>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessibilityFeature">readingOrder</meta>
+    <meta property="schema:accessibilityHazard">none</meta>
+    <meta property="schema:accessModeSufficient">textual,visual</meta>
+    <meta property="schema:accessibilitySummary">This publication may not have complete alternative text descriptions.</meta>
+    <meta name="cover" content="id-7184255607578080420"/>
+  <meta property="media:duration" refines="#tp-mo-pg-header">0:03:19.710</meta><meta property="media:duration">0:03:19.710</meta><meta property="media:active-class">-epub-media-overlay-active</meta><meta property="media:narrator">LibriVox volunteer</meta><meta property="dcterms:modified">2026-12-07T06:56:36Z</meta></metadata>
+  <manifest>
+    <!--Image: 988 x 1440 size=204644 -->
+    <item href="8880835592135363515_cover.jpg" id="id-7184255607578080420" media-type="image/jpeg" properties="cover-image"/>
+    <!--Image: 969 x 1440 size=235356 q=40-->
+    <item href="8880835592135363515_frontispiece.jpg" id="img_images_frontispiece.jpg" media-type="image/jpeg"/>
+    <!--Image: 973 x 1440 size=31530 -->
+    <item href="8880835592135363515_titlepage.png" id="img_images_titlepage.png" media-type="image/png"/>
+    <!--Image: 921 x 626 size=224185 (was 1440 x 979 scale=0.64) -->
+    <item href="8880835592135363515_p030.png" id="img_images_p030.png" media-type="image/png"/>
+    <!--Image: 773 x 1152 size=226848 (was 967 x 1440 scale=0.80) -->
+    <item href="8880835592135363515_p034.png" id="img_images_p034.png" media-type="image/png"/>
+    <!--Image: 1152 x 778 size=218239 (was 1440 x 973 scale=0.80) -->
+    <item href="8880835592135363515_p040.png" id="img_images_p040.png" media-type="image/png"/>
+    <!--Image: 921 x 622 size=197452 (was 1440 x 972 scale=0.64) -->
+    <item href="8880835592135363515_p046.png" id="img_images_p046.png" media-type="image/png"/>
+    <!--Image: 921 x 617 size=216218 (was 1440 x 965 scale=0.64) -->
+    <item href="8880835592135363515_p052.png" id="img_images_p052.png" media-type="image/png"/>
+    <!--Image: 921 x 620 size=182081 (was 1440 x 970 scale=0.64) -->
+    <item href="8880835592135363515_p056.png" id="img_images_p056.png" media-type="image/png"/>
+    <!--Image: 921 x 622 size=182391 (was 1440 x 973 scale=0.64) -->
+    <item href="8880835592135363515_p066.png" id="img_images_p066.png" media-type="image/png"/>
+    <!--Image: 921 x 621 size=202468 (was 1440 x 971 scale=0.64) -->
+    <item href="8880835592135363515_p070.png" id="img_images_p070.png" media-type="image/png"/>
+    <!--Image: 619 x 921 size=191303 (was 968 x 1440 scale=0.64) -->
+    <item href="8880835592135363515_p078.png" id="img_images_p078.png" media-type="image/png"/>
+    <!--Image: 921 x 620 size=213104 (was 1440 x 970 scale=0.64) -->
+    <item href="8880835592135363515_p082.png" id="img_images_p082.png" media-type="image/png"/>
+    <!--Image: 921 x 624 size=186611 (was 1440 x 975 scale=0.64) -->
+    <item href="8880835592135363515_p092.png" id="img_images_p092.png" media-type="image/png"/>
+    <!--Image: 776 x 1152 size=236168 (was 970 x 1440 scale=0.80) -->
+    <item href="8880835592135363515_p100.png" id="img_images_p100.png" media-type="image/png"/>
+    <!--Image: 921 x 623 size=207172 (was 1440 x 974 scale=0.64) -->
+    <item href="8880835592135363515_p106.png" id="img_images_p106.png" media-type="image/png"/>
+    <!--Image: 623 x 921 size=207277 (was 974 x 1440 scale=0.64) -->
+    <item href="8880835592135363515_p120.png" id="img_images_p120.png" media-type="image/png"/>
+    <!--Image: 1152 x 774 size=226623 (was 1440 x 968 scale=0.80) -->
+    <item href="8880835592135363515_p126.png" id="img_images_p126.png" media-type="image/png"/>
+    <!--Image: 1152 x 772 size=246917 (was 1440 x 965 scale=0.80) -->
+    <item href="8880835592135363515_p130.png" id="img_images_p130.png" media-type="image/png"/>
+    <!--Image: 921 x 629 size=195434 (was 1440 x 983 scale=0.64) -->
+    <item href="8880835592135363515_p136.png" id="img_images_p136.png" media-type="image/png"/>
+    <!--Image: 921 x 618 size=202634 (was 1440 x 967 scale=0.64) -->
+    <item href="8880835592135363515_p142.png" id="img_images_p142.png" media-type="image/png"/>
+    <!--Image: 921 x 629 size=185309 (was 1440 x 983 scale=0.64) -->
+    <item href="8880835592135363515_p152.png" id="img_images_p152.png" media-type="image/png"/>
+    <!--Image: 921 x 615 size=200116 (was 1440 x 962 scale=0.64) -->
+    <item href="8880835592135363515_p164.png" id="img_images_p164.png" media-type="image/png"/>
+    <!--Image: 921 x 622 size=192075 (was 1440 x 972 scale=0.64) -->
+    <item href="8880835592135363515_p172.png" id="img_images_p172.png" media-type="image/png"/>
+    <!--Image: 1152 x 781 size=256902 (was 1440 x 977 scale=0.80) -->
+    <item href="8880835592135363515_p178.png" id="img_images_p178.png" media-type="image/png"/>
+    <!--Image: 921 x 629 size=179156 (was 1440 x 983 scale=0.64) -->
+    <item href="8880835592135363515_p182.png" id="img_images_p182.png" media-type="image/png"/>
+    <item href="pgepub.css" id="item1" media-type="text/css"/>
+    <item href="0.css" id="item2" media-type="text/css"/>
+    <item href="1.css" id="item3" media-type="text/css"/>
+    <!--Chunk: size=226766 Split on div-->
+    <item href="9116692836641577883_66923-h-0.htm.xhtml" id="pg-header" media-type="application/xhtml+xml" media-overlay="tp-mo-pg-header"/>
+    <!--Chunk: size=2836 Split on footer-->
+    <item href="9116692836641577883_66923-h-1.htm.xhtml" id="item4" media-type="application/xhtml+xml"/>
+    <!--Chunk: size=19615-->
+    <item href="9116692836641577883_66923-h-2.htm.xhtml" id="pg-footer" media-type="application/xhtml+xml"/>
+    <item href="toc.xhtml" id="ncx" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncx2" media-type="application/x-dtbncx+xml"/>
+    <item href="wrap0000.xhtml" id="coverpage-wrapper" media-type="application/xhtml+xml" properties="svg"/>
+  <item id="tp-audio-001" href="audio/tp-001.ogg" media-type="audio/ogg; codecs=opus"/><item id="tp-readalong-css" href="tp-readalong.css" media-type="text/css"/><item id="tp-mo-pg-header" href="9116692836641577883_66923-h-0.htm.smil" media-type="application/smil+xml"/><item id="tp-pls" href="tp-pronunciations.pls" media-type="application/pls+xml"/><item id="tp-glossary" href="tp-glossary.xhtml" media-type="application/xhtml+xml" properties="glossary"/><item id="tp-glossary-keys" href="tp-glossary-keys.xml" media-type="application/vnd.epub.search-key-map+xml" properties="search-key-map glossary"/></manifest>
+  <spine toc="ncx2">
+    <itemref idref="coverpage-wrapper"/>
+    <itemref idref="pg-header"/>
+    <itemref idref="item4"/>
+    <itemref idref="pg-footer"/>
+  <itemref idref="tp-glossary" linear="no"/></spine>
+</package>

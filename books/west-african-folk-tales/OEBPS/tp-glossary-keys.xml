@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<search-key-map xmlns="http://www.idpf.org/2007/ops" xml:lang="en">
+  <search-key-group href="tp-glossary.xhtml#g-accordingly">
+    <match value="accordingly"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-amazed">
+    <match value="amazed"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-approach">
+    <match value="approach">
+      <value value="approached"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-boa">
+    <match value="boa"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-cleverness">
+    <match value="cleverness"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-conceited">
+    <match value="conceited"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-condition">
+    <match value="condition">
+      <value value="conditions"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-constrictor">
+    <match value="constrictor"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-declare">
+    <match value="declare">
+      <value value="declared"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-den">
+    <match value="den"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-dispute">
+    <match value="dispute"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-earthen">
+    <match value="earthen"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-fulfil">
+    <match value="fulfil">
+      <value value="fulfilling"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-helpless">
+    <match value="helpless"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-innocently">
+    <match value="innocently"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-measure">
+    <match value="measure"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-olden">
+    <match value="olden"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-permission">
+    <match value="permission"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-seal">
+    <match value="seal">
+      <value value="sealed"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-sight">
+    <match value="sight">
+      <value value="sights"/>
+    </match>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-surprising">
+    <match value="surprising"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-thereupon">
+    <match value="thereupon"/>
+  </search-key-group>
+  <search-key-group href="tp-glossary.xhtml#g-vessel">
+    <match value="vessel"/>
+  </search-key-group>
+</search-key-map>

@@ -43,6 +43,22 @@ jobs:
     #   kolibri-jobs: 3                    # ... split between 3 jobs that run at the same time
     #   skip-for: "*.md docs/*"            # files that never reach learners (changing only these skips the slow checks)
 
+  # The builder (talking_pages/): its tests, with ffmpeg and espeak-ng as a school's server would have them.
+  builder:
+    name: Builder
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg and espeak-ng
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng
+      - name: Install the builder
+        run: pip install ".[numbers,test]"
+      - name: Test it
+        run: python -m pytest tests -q
+
   # The name the "Protect main" ruleset asks for (see docs/platforms/GITHUB_PAGES.md in the
   # kit): it passes only when every job above passed. Add new jobs to "needs". (Jobs the kit
   # skips on purpose, like the slow ones for a pull request that changes only documents, count
@@ -50,7 +66,7 @@ jobs:
   checks-passed:
     name: Checks passed
     if: always()
-    needs: [kit]
+    needs: [kit, builder]
     runs-on: ubuntu-latest
     steps:
       - name: Every check passed

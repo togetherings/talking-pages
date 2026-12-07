@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A tiny wordnet in WN-LMF 1.3 for tests: definitions written for Talking Pages (MIT), not from a real wordnet. -->
+<LexicalResource xmlns:dc="https://globalwordnet.github.io/schemas/dc/">
+<Lexicon id="tp-sample" label="Talking Pages sample definitions" language="en" email="none@example.org" license="https://opensource.org/license/mit" version="1">
+<LexicalEntry id="tp-accordingly-r"><Lemma writtenForm="accordingly" partOfSpeech="r"/><Sense id="tp-accordingly-s1" synset="tp-syn-0"/></LexicalEntry>
+<LexicalEntry id="tp-amazed-a"><Lemma writtenForm="amazed" partOfSpeech="a"/><Sense id="tp-amazed-s1" synset="tp-syn-1"/></LexicalEntry>
+<LexicalEntry id="tp-approach-v"><Lemma writtenForm="approach" partOfSpeech="v"/><Sense id="tp-approach-s1" synset="tp-syn-2"/></LexicalEntry>
+<LexicalEntry id="tp-boa-n"><Lemma writtenForm="boa" partOfSpeech="n"/><Sense id="tp-boa-s1" synset="tp-syn-3"/></LexicalEntry>
+<LexicalEntry id="tp-cleverness-n"><Lemma writtenForm="cleverness" partOfSpeech="n"/><Sense id="tp-cleverness-s1" synset="tp-syn-4"/></LexicalEntry>
+<LexicalEntry id="tp-conceited-a"><Lemma writtenForm="conceited" partOfSpeech="a"/><Sense id="tp-conceited-s1" synset="tp-syn-5"/></LexicalEntry>
+<LexicalEntry id="tp-condition-n"><Lemma writtenForm="condition" partOfSpeech="n"/><Sense id="tp-condition-s1" synset="tp-syn-6"/></LexicalEntry>
+<LexicalEntry id="tp-constrictor-n"><Lemma writtenForm="constrictor" partOfSpeech="n"/><Sense id="tp-constrictor-s1" synset="tp-syn-7"/></LexicalEntry>
+<LexicalEntry id="tp-declare-v"><Lemma writtenForm="declare" partOfSpeech="v"/><Sense id="tp-declare-s1" synset="tp-syn-8"/></LexicalEntry>
+<LexicalEntry id="tp-den-n"><Lemma writtenForm="den" partOfSpeech="n"/><Sense id="tp-den-s1" synset="tp-syn-9"/></LexicalEntry>
+<LexicalEntry id="tp-dispute-n"><Lemma writtenForm="dispute" partOfSpeech="n"/><Sense id="tp-dispute-s1" synset="tp-syn-10"/></LexicalEntry>
+<LexicalEntry id="tp-earthen-a"><Lemma writtenForm="earthen" partOfSpeech="a"/><Sense id="tp-earthen-s1" synset="tp-syn-11"/></LexicalEntry>
+<LexicalEntry id="tp-fulfil-v"><Lemma writtenForm="fulfil" partOfSpeech="v"/><Form writtenForm="fulfilling"/><Sense id="tp-fulfil-s1" synset="tp-syn-12"/></LexicalEntry>
+<LexicalEntry id="tp-helpless-a"><Lemma writtenForm="helpless" partOfSpeech="a"/><Sense id="tp-helpless-s1" synset="tp-syn-13"/></LexicalEntry>
+<LexicalEntry id="tp-innocently-r"><Lemma writtenForm="innocently" partOfSpeech="r"/><Sense id="tp-innocently-s1" synset="tp-syn-14"/></LexicalEntry>
+<LexicalEntry id="tp-measure-v"><Lemma writtenForm="measure" partOfSpeech="v"/><Sense id="tp-measure-s1" synset="tp-syn-15"/></LexicalEntry>
+<LexicalEntry id="tp-olden-a"><Lemma writtenForm="olden" partOfSpeech="a"/><Sense id="tp-olden-s1" synset="tp-syn-16"/></LexicalEntry>
+<LexicalEntry id="tp-permission-n"><Lemma writtenForm="permission" partOfSpeech="n"/><Sense id="tp-permission-s1" synset="tp-syn-17"/></LexicalEntry>
+<LexicalEntry id="tp-seal-v"><Lemma writtenForm="seal" partOfSpeech="v"/><Sense id="tp-seal-s1" synset="tp-syn-18"/></LexicalEntry>
+<LexicalEntry id="tp-sight-n"><Lemma writtenForm="sight" partOfSpeech="n"/><Sense id="tp-sight-s1" synset="tp-syn-19"/></LexicalEntry>
+<LexicalEntry id="tp-surprising-a"><Lemma writtenForm="surprising" partOfSpeech="a"/><Sense id="tp-surprising-s1" synset="tp-syn-20"/></LexicalEntry>
+<LexicalEntry id="tp-thereupon-r"><Lemma writtenForm="thereupon" partOfSpeech="r"/><Sense id="tp-thereupon-s1" synset="tp-syn-21"/></LexicalEntry>
+<LexicalEntry id="tp-vessel-n"><Lemma writtenForm="vessel" partOfSpeech="n"/><Sense id="tp-vessel-s1" synset="tp-syn-22"/></LexicalEntry>
+<Synset id="tp-syn-0" partOfSpeech="r"><Definition>Because of that; so.</Definition><Example>It started to rain. Accordingly, we went inside.</Example></Synset>
+<Synset id="tp-syn-1" partOfSpeech="a"><Definition>Very surprised.</Definition><Example>We were amazed by how fast she ran.</Example></Synset>
+<Synset id="tp-syn-2" partOfSpeech="v"><Definition>To come nearer to something.</Definition><Example>As he approached the village, he heard drums.</Example></Synset>
+<Synset id="tp-syn-3" partOfSpeech="n"><Definition>A large snake that kills animals by wrapping around them and squeezing.</Definition><Example>The boa wrapped itself around the branch.</Example></Synset>
+<Synset id="tp-syn-4" partOfSpeech="n"><Definition>Being quick to understand and good at solving problems.</Definition><Example>Everyone praised the girl&#x27;s cleverness.</Example></Synset>
+<Synset id="tp-syn-5" partOfSpeech="a"><Definition>Thinking too highly of yourself; too proud.</Definition><Example>He was so conceited that he wanted every story to be about him.</Example></Synset>
+<Synset id="tp-syn-6" partOfSpeech="n"><Definition>Something that must happen before something else is allowed.</Definition><Example>You may go out on one condition: finish your homework first.</Example></Synset>
+<Synset id="tp-syn-7" partOfSpeech="n"><Definition>A snake that kills by squeezing its prey. A boa constrictor is one kind.</Definition><Example>A python is also a constrictor.</Example></Synset>
+<Synset id="tp-syn-8" partOfSpeech="v"><Definition>To say something clearly and firmly.</Definition><Example>The bees declared that they could fly into the jar.</Example></Synset>
+<Synset id="tp-syn-9" partOfSpeech="n"><Definition>The home of a wild animal, often a cave or hole.</Definition><Example>The lion slept in its den.</Example></Synset>
+<Synset id="tp-syn-10" partOfSpeech="n"><Definition>An argument or disagreement.</Definition><Example>The two farmers had a dispute about the land.</Example></Synset>
+<Synset id="tp-syn-11" partOfSpeech="a"><Definition>Made of baked clay or earth.</Definition><Example>Water stays cool in an earthen pot.</Example></Synset>
+<Synset id="tp-syn-12" partOfSpeech="v"><Definition>To do what was asked, promised or required.</Definition><Example>He fulfilled his promise to help.</Example></Synset>
+<Synset id="tp-syn-13" partOfSpeech="a"><Definition>Not able to protect or look after yourself.</Definition><Example>A newborn baby is helpless.</Example></Synset>
+<Synset id="tp-syn-14" partOfSpeech="r"><Definition>Without suspecting any trick or harm.</Definition><Example>The boa innocently lay down next to the stick.</Example></Synset>
+<Synset id="tp-syn-15" partOfSpeech="v"><Definition>To find out how long, big or heavy something is.</Definition><Example>Measure the table with a ruler.</Example></Synset>
+<Synset id="tp-syn-16" partOfSpeech="a"><Definition>From a time long ago.</Definition><Example>In the olden days, people travelled on foot.</Example></Synset>
+<Synset id="tp-syn-17" partOfSpeech="n"><Definition>Being allowed to do something.</Definition><Example>You need permission to leave class early.</Example></Synset>
+<Synset id="tp-syn-18" partOfSpeech="v"><Definition>To close something tightly so nothing can get in or out.</Definition><Example>Seal the bag so the rice stays dry.</Example></Synset>
+<Synset id="tp-syn-19" partOfSpeech="n"><Definition>Something that you see, especially something interesting.</Definition><Example>The waterfall was a wonderful sight.</Example></Synset>
+<Synset id="tp-syn-20" partOfSpeech="a"><Definition>Not expected; causing surprise.</Definition><Example>The test results were surprising.</Example></Synset>
+<Synset id="tp-syn-21" partOfSpeech="r"><Definition>Right after that; then.</Definition><Example>The bell rang. Thereupon the pupils ran outside.</Example></Synset>
+<Synset id="tp-syn-22" partOfSpeech="n"><Definition>A container for holding liquid or other things, such as a pot or jar.</Definition><Example>She filled the vessel with water.</Example></Synset>
+</Lexicon>
+</LexicalResource>

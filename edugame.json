@@ -1,26 +1,51 @@
 {
   "format": 1,
   "type": "saved",
-  "id": "org.example.my-game",
+  "id": "org.togetherings.talking-pages",
   "version": "0.1.0",
   "languages": [
     "en",
     "fr"
   ],
   "icon": "icon.svg",
-  "color": "#2f6f5e",
+  "color": "#1f2a5c",
   "exclude": [
     "README.md",
     "CHANGELOG.md",
     "CLAUDE.md",
     "LICENSE",
+    "pyproject.toml",
+    "talking_pages/*",
+    "talking_pages.egg-info/*",
+    "tools/*",
     "tests/*",
+    "dist/*",
     "screenshots/*",
     "kolibri-screenshots/*",
     "games-page-screenshots/*"
   ],
   "authors": [
-    "Your name"
+    "togetherings"
   ],
-  "license": "CC-BY-4.0"
+  "license": "MIT",
+  "options": {
+    "theme": "auto",
+    "header": true
+  },
+  "package_files": [
+    "books/*"
+  ],
+  "packages": [
+    {
+      "id": "west-african-folk-tales",
+      "title": "package.west_african_folk_tales",
+      "description": "package.west_african_folk_tales_about",
+      "files": [
+        "books/west-african-folk-tales/*"
+      ],
+      "config": {
+        "book": "books/west-african-folk-tales/"
+      }
+    }
+  ]
 }
