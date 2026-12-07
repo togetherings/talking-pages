@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "talking-pages"
+dynamic = ["version"]
+description = "Make read-along books (EPUB 3 with Media Overlays) from an e-book and its narration, offline."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "togetherings" }]
+dependencies = [
+  "lxml>=4.9",
+  "pocketsphinx>=5.0",
+]
+
+[project.optional-dependencies]
+# Better spoken numbers (LGPL, a separate library) and pronunciation guesses for unknown words (Apache 2.0;
+# needs NLTK's data downloaded once: see README). espeak-ng, if installed, is used before g2p_en.
+numbers = ["num2words"]
+guesses = ["g2p_en"]
+test = ["pytest"]
+
+[project.scripts]
+talking-pages = "talking_pages.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "talking_pages.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["talking_pages*"]

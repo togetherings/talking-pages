@@ -9,3 +9,5 @@ games-page-screenshots/
 __pycache__/
 *.pyc
 .DS_Store
+*.egg-info/
+build/
