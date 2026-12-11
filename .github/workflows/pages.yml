@@ -27,4 +27,4 @@ concurrency:
 jobs:
   pages:
     name: Pages
-    uses: togetherings/edugame-kit/.github/workflows/game-pages.yml@v0.4.0
+    uses: togetherings/edugame-kit/.github/workflows/game-pages.yml@v0.5.1
