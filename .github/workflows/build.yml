@@ -31,7 +31,7 @@ permissions:
 jobs:
   kit:
     name: Kit
-    uses: togetherings/edugame-kit/.github/workflows/game.yml@v0.4.0
+    uses: togetherings/edugame-kit/.github/workflows/game.yml@v0.5.1
     with:
       browser-tests: python -m tests.e2e_browser --screenshots screenshots   # the game's browser test (Playwright)
       games-page: true                     # also play it on the Kolibri Games games page
